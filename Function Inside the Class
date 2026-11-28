@@ -1,0 +1,22 @@
+#include <iostream>
+using namespace std;
+
+class Student {
+public:
+    int roll;
+    string name;
+
+    void display() {
+        cout << "Roll No: " << roll << endl;
+        cout << "Name: " << name << endl;
+    }
+};
+
+int main() {
+    Student s;
+    s.roll = 101;
+    s.name = "Rahul";
+
+    s.display();
+    return 0;
+}
