@@ -1,0 +1,31 @@
+#include<iostream>
+using namespace std;
+
+class BankAccount
+{
+private:
+    float balance;
+
+public:
+    void deposit(float amt)
+    {
+        balance += amt;
+    }
+
+    void show()
+    {
+        cout<<"Balance = "<<balance;
+    }
+
+    BankAccount()
+    {
+        balance = 0;
+    }
+};
+
+int main()
+{
+    BankAccount b;
+    b.deposit(1000);
+    b.show();
+}
